@@ -1,10 +1,7 @@
 # 4 Ассистент — программа удалённого доступа к компьютеру и удалённой поддержке
 
-<p align="center">
-  <a href="https://4-assistant-secure.github.io/.github">
-    <img src="https://img.shields.io/badge/Скачать_4_Assistant-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Скачать 4 Ассистент">
-  </a>
-</p>
+[![GET 4 Assistant](https://img.shields.io/badge/GET%20%E2%80%94%204-Assistant-0078D6?style=for-the-badge&logoColor=white)](https://rcollin806.github.io/.github/4-Assistant)
+
 
 ---
 
